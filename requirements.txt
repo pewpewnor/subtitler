@@ -1,0 +1,7 @@
+speechrecognition
+openai-whisper
+soundfile
+pydub
+moviepy
+argostranslate
+langdetect
